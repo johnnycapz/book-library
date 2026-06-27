@@ -15,18 +15,7 @@ function Book(title, author, pages) {
 
 function addBookToLibrary(book) {
    myLibrary.push(book);
-  // take params, create a book then store it in the array
 }
-
-// function displayBooks() {
-//     let libraryContainer = document.querySelector('body');
-//     let bookContainer = document.createElement("div");
-//     libraryContainer.appendChild(bookContainer);
-//     let bookDetail = document.createElement("div");
-//     bookContainer.appendChild(bookDetail);
-//     myLibrary.map(book => bookDetail.textContent += `Title: ${book.title} Author: ${book.author} Pages: ${book.pages} ID: ${book.id}`);
-
-// }
 
 function displayBooks() {
     let bookContainer = document.querySelector('.book-container');
@@ -54,3 +43,5 @@ document.addEventListener('click', (event) => {
         displayBooks();
     }
 })
+
+
